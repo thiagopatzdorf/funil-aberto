@@ -1,4 +1,4 @@
-"""funil-aberto: a operação de venda online inteira num processo só (MIT).
+"""funil-aberto: a operação de venda online inteira num processo só (AGPL-3.0).
 
 Tracker com atribuição + Meta CAPI, página de VSL, checkout com Pix direto na sua chave,
 área de membros, recuperação de checkout abandonado (WhatsApp/e-mail), robô de mensagens

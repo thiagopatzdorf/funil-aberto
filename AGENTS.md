@@ -6,7 +6,7 @@
 
 ## O que é, em uma frase
 
-A operação de venda online (digital/DR) inteira num processo só, de código aberto (MIT): tracker com UTM e Meta CAPI, página de VSL,
+A operação de venda online (digital/DR) inteira num processo só, de código aberto (AGPL-3.0): tracker com UTM e Meta CAPI, página de VSL,
 checkout com Pix direto na chave do vendedor (sem gateway), order bump, área de membros, recuperação de carrinho por WhatsApp/e-mail/Telegram,
 robô por palavra-chave estilo Manychat, spy da Biblioteca de Anúncios e integrações pela Composio. **Python 3.10+ só com a biblioteca
 padrão + SQLite.** Roda com `python3 app.py`.
@@ -34,7 +34,7 @@ Um PR só entra com os três verdes. O CI (`.github/workflows/ci.yml`) roda exat
 | `conexoes.py` | os provedores: WhatsApp (maus-conexoes, Evolution própria ou Cloud API), Telegram Bot API, Composio (link, execução, `disparar`) | lógica de negócio |
 | `pix.py` | BR Code estático (copia e cola) com CRC16 do Banco Central | — |
 | `config.json` | **o negócio como dado**: produtos, preços, VSL, order bump, depoimentos, FAQ, sequência de recuperação, fluxos do robô, integrações | — |
-| `static/` | `estilo.css`, `funil.js` (CTA da VSL, cronômetro, QR, Pix), `qrcode.js` (MIT), fontes OFL, `demo/` (imagens e vídeo da demo, com créditos) | biblioteca por CDN |
+| `static/` | `estilo.css`, `funil.js` (CTA da VSL, cronômetro, QR, Pix), `qrcode.js` (AGPL-3.0), fontes OFL, `demo/` (imagens e vídeo da demo, com créditos) | biblioteca por CDN |
 | `docs/` | banners do README (claro e escuro) e `telas/` com os prints; refaça os prints quando a tela mudar | imagem de terceiro sem licença |
 | `site/` | a página de conceito (https://funil.fabweb.io), estática | o app |
 | `tests/` | `test_funil.py` (o funil inteiro), `test_conexoes.py` (provedores falsos em HTTP), `test_telas.py` (CSP, formato BRL, vídeo com Range), `test_bump.py`, `test_concorrencia.py` (schema uma vez, reserva atômica da recuperação, fila do socket, `WORKERS`), `test_regras_do_repo.py` (as regras deste arquivo que dá para conferir) | rede de verdade |

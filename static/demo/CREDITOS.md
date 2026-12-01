@@ -9,3 +9,4 @@ Fotos do Unsplash (licença Unsplash: uso livre, crédito por cortesia), servida
 | `modulo-2.webp` | https://unsplash.com/photos/0I21xHfgw0E | Julian (@julianchrist) |
 | `capa.webp` | https://unsplash.com/photos/CrW-TbykPBQ | Icons8 Team |
 | `vsl-demo.mp4` | montado com ffmpeg a partir de banner, modulo-1, modulo-2 e capa (acima), com texto nosso | mesmos autores |
+| `vsl-demo.jpg` | quadro de 3 s do `vsl-demo.mp4` (capa na galeria de vídeos da Genesis) | Christin Hume |
